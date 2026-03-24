@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Mundo do Trabalho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Trampo<span>Expert</span></div>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Carreiras</a></li>
+                <li><a href="#">Dicas</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>O futuro do trabalho começa aqui</h1>
+        <p>Explore novas carreiras, tendências de mercado e dicas para sua evolução profissional.</p>
+        <button onclick="saibaMais()">Explorar Agora</button>
+    </section>
+
+    <main class="container">
+        <h2>Áreas em Destaque</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <h3>Tecnologia</h3>
+                <p>IA, desenvolvimento de software e análise de dados são os pilares da década.</p>
+            </div>
+            <div class="card">
+                <h3>Sustentabilidade</h3>
+                <p>Carreiras verdes focadas em ESG e energias renováveis estão em alta.</p>
+            </div>
+            <div class="card">
+                <h3>Soft Skills</h3>
+                <p>Inteligência emocional e comunicação são diferenciais indispensáveis.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Portal Mundo do Trabalho - Criado com Gemini</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
